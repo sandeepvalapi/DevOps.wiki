@@ -17,3 +17,15 @@ Installing Sonar on Ubuntu 👍
 	http://dev.mamikon.net/installing-sonarqube-on-ubuntu/
 
 5.	Default username and password for Sonar: admin/admin
+
+***
+
+
+For configuring MYSQL:
+While creating maven build using mvn sonar:sonar, we need to enable mysql as public access.
+Helpful link:
+Question: Failed to connect database cannot create pool connection factory
+Answer: http://stackoverflow.com/questions/6865538/solving-a-communications-link-failure-with-jdbc-and-mysql
+Building using Sonar:
+MVN –e –X –Dsonar.host.url = http://localhost:9000/sonar sonar: sonar
+(Replace localhost with appropriate sonar server location)
