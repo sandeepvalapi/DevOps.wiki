@@ -1,1 +1,1 @@
-Copyright protected to Sandeep Valapishetty
+Since I am looking forward for people to contribute and add content, this is not Copyright protected. The information provided is valid and tested against the topic.
