@@ -1,1 +1,1 @@
-Since I am looking forward for people to contribute and add content, this is not Copyright protected. The information provided is valid and tested against the topic.
+Looking forward for people to contribute and add content, its not Copyright protected. 
