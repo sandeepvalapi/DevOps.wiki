@@ -1,10 +1,15 @@
 ###System credentials:###
 
 1.	Login to aws.amazon.com.
+
 2.	Use credentials provided.
+
 3.	Select EC2.
+
 4.	Select EC2 Instances.
+
 5.	Click on each instance for more details.
+
 6.	Use super putty or putty for logging into remote. 
 
 Since we are using AWS Free tier, all the machines are being running on Ubuntu 14.04 OS. Each instance runs on 1 GB RAM.
@@ -14,12 +19,19 @@ Since we are using AWS Free tier, all the machines are being running on Ubuntu 1
 Creating Ubuntu AWS instance 👍 
 
 1.	EC2 Dashboard -> Create Instance will create new AWS instance. 
+
 2.	After selecting Launch Instance, there are sequence of steps to create instance. AWS will ask us to select any one          of the servers-> here select Ubuntu.
+
 3.      Complete sequence of steps.
+
 4.	Once completed the process we need to check the security group. This option will enable incoming and outgoing ports to the network.
+
 5.	After creating new instance, on selecting of one instance will show us complete details of the instance.
+
 6. Use Putty for connecting to created AWS instance. Create a PPK file and use the PPK during Login. Futher information will be provided with AWS by Right Click on the instance. 
+
 7.	After logging into the remote system, we need to enable ports to public URL. By default the IP is local I.e: 127.0.0.1 we need to make it 0.0.0.0
+
 8.	There are some helpful steps below 👍 
 
         #to save the rules you have created and to load them when the server starts.
