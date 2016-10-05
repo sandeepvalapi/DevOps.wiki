@@ -13,4 +13,4 @@ Since we are using AWS Free tier, all the machines are being running on Ubuntu 1
 Creating Ubuntu AWS instance 👍 
 
 1.	EC2 Dashboard -> Create Instance will create new AWS instance. 
-![](C:\Users\svalapi\Desktop\Github Content\AWS\1.png)
+![Image 1](C:\Users\svalapi\Desktop\Github Content\AWS\1.png)
