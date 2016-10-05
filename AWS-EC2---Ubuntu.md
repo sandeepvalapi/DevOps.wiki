@@ -56,11 +56,11 @@ Creating Ubuntu AWS instance 👍
 
 9.	Below are some helpful links that can be used during port enable :
 
-       (( http://stackoverflow.com/questions/21966082/cannot-access-tomcat-instance-installed-in-ec2))
+       <http://stackoverflow.com/questions/21966082/cannot-access-tomcat-instance-installed-in-ec2>
 
-        http://stackoverflow.com/questions/9604840/how-to-configure-direct-http-access-to-ec2-instance
+       <http://stackoverflow.com/questions/9604840/how-to-configure-direct-http-access-to-ec2-instance>
 
-        https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04
+       <https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-iptables-on-ubuntu-14-04>
 
-        https://mobiarch.wordpress.com/2012/07/30/running-jboss-as-7-on-amazon-ec2/
+       <https://mobiarch.wordpress.com/2012/07/30/running-jboss-as-7-on-amazon-ec2/>
 
