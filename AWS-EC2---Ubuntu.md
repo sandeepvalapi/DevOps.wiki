@@ -1,4 +1,4 @@
-System credentials:
+###System credentials:###
 
 1.	Login to aws.amazon.com.
 2.	Use credentials provided.
@@ -9,8 +9,48 @@ System credentials:
 
 Since we are using AWS Free tier, all the machines are being running on Ubuntu 14.04 OS. Each instance runs on 1 GB RAM.
 
+***
 
 Creating Ubuntu AWS instance 👍 
 
 1.	EC2 Dashboard -> Create Instance will create new AWS instance. 
-![Image 1](C:\Users\svalapi\Desktop\Github Content\AWS\1.png)
+2.	After selecting Launch Instance, there are sequence of steps to create instance. AWS will ask us to select any one          of the servers-> here select Ubuntu.
+3.      Complete sequence of steps.
+4.	Once completed the process we need to check the security group. This option will enable incoming and outgoing ports to the network.
+5.	After creating new instance, on selecting of one instance will show us complete details of the instance.
+6. Use Putty for connecting to created AWS instance. Create a PPK file and use the PPK during Login. Futher information will be provided with AWS by Right Click on the instance. 
+7.	After logging into the remote system, we need to enable ports to public URL. By default the IP is local I.e: 127.0.0.1 we need to make it 0.0.0.0
+8.	There are some helpful steps below 👍 
+
+        #to save the rules you have created and to load them when the server starts.
+
+        sudo apt-get install iptables-persistent
+
+        sudo service iptables-persistent start
+
+        #the rule that explicitly accepts your current SSH connection
+
+        sudo iptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+
+        #block all incoming traffic, except for those: 22 for SSH and 80 for web traffic
+
+        sudo iptables -A INPUT -p tcp --dport ssh -j ACCEPT
+
+        #block the remaining traffic
+
+        sudo iptables -A INPUT -j DROP
+
+        #allow loopback access
+
+        sudo iptables -I INPUT 1 -i lo -j ACCEPT
+
+        #save changes
+
+        sudo /etc/init.d/iptables-persistent save
+
+        #allow port 8080
+
+        sudo iptables -I INPUT 1 -p tcp --dport 8080 -j ACCEPT
+
+        sudo /etc/init.d/iptables-persistent save
+
