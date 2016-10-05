@@ -20,19 +20,17 @@ Creating Ubuntu AWS instance 👍
 
 1.	EC2 Dashboard -> Create Instance will create new AWS instance. 
 
-2.	After selecting Launch Instance, there are sequence of steps to create instance. AWS will ask us to select any one          of the servers-> here select Ubuntu.
+2.	After selecting Launch Instance, there are sequence of steps to create instance. AWS will ask us to select any one          of the servers-> here select Ubuntu. Complete sequence of steps
 
-3.      Complete sequence of steps.
+3.	Once completed the process we need to check the security group. This option will enable incoming and outgoing ports to the network.
 
-4.	Once completed the process we need to check the security group. This option will enable incoming and outgoing ports to the network.
+4.	After creating new instance, on selecting of one instance will show us complete details of the instance.
 
-5.	After creating new instance, on selecting of one instance will show us complete details of the instance.
+5. Use Putty for connecting to created AWS instance. Create a PPK file and use the PPK during Login. Futher information will be provided with AWS by Right Click on the instance. 
 
-6. Use Putty for connecting to created AWS instance. Create a PPK file and use the PPK during Login. Futher information will be provided with AWS by Right Click on the instance. 
+6.	After logging into the remote system, we need to enable ports to public URL. By default the IP is local I.e: 127.0.0.1 we need to make it 0.0.0.0
 
-7.	After logging into the remote system, we need to enable ports to public URL. By default the IP is local I.e: 127.0.0.1 we need to make it 0.0.0.0
-
-8.	There are some helpful steps below 👍 
+7.	There are some helpful steps below 👍 
 
         #to save the rules you have created and to load them when the server starts.
 
@@ -66,7 +64,7 @@ Creating Ubuntu AWS instance 👍
 
         sudo /etc/init.d/iptables-persistent save
 
-9.	Below are some helpful links that can be used during port enable :
+8.	Below are some helpful links that can be used during port enable :
 
        <http://stackoverflow.com/questions/21966082/cannot-access-tomcat-instance-installed-in-ec2>
 
