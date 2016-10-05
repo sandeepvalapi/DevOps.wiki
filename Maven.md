@@ -44,3 +44,10 @@ Maven Settings Configuration for Nexus and Sonar
 -XX:NewRatio=3: Set the size of the Young Generation as a ratio of the size of the Old Generation.
 
 -XX:SurvivorRatio=10: Set the size of Eden space relative to the size of a survivor space.
+
+
+###For further Maven POM Help 👍 ###
+
+<http://maven.apache.org/ref/3.3.9/maven-settings/settings.html>
+
+
