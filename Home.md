@@ -9,3 +9,4 @@ Here are the various areas where I contribute 👍
 5. Sonar
 6. Nexus
 7. Jenkins CI
+8. Nagios
