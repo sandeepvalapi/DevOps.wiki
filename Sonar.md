@@ -1,6 +1,6 @@
 SonarQube (formerly Sonar[1]) is an open source platform for continuous inspection of code quality.
 
-Installing Sonar on Ubuntu 👍 
+##Installing Sonar on Ubuntu 👍 
 
 1.	Create a fresh Ubuntu OS
 
@@ -20,7 +20,7 @@ Installing Sonar on Ubuntu 👍
 
 ***
 
-For configuring MYSQL:
+##For configuring MYSQL:
 
 While creating maven build using mvn sonar:sonar, we need to enable mysql as public access.
 
@@ -34,3 +34,15 @@ Building using Sonar:
 
 MVN –e –X –Dsonar.host.url = http://localhost:9000/sonar sonar: sonar
 (Replace localhost with appropriate sonar server location)
+
+
+***
+
+## Sonar configuration for Ant based projects
+
+Windows:
+
+1. Download sonar from [https://www.sonarqube.org/downloads/](https://www.sonarqube.org/downloads/)
+2. Unzip downloaded sonar package into any of the folder
+3. Sonar comes with embedded SQL which can be used for testing sample applications
+
