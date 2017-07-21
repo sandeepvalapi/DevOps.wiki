@@ -44,5 +44,72 @@ Windows:
 
 1. Download sonar from [https://www.sonarqube.org/downloads/](https://www.sonarqube.org/downloads/)
 2. Unzip downloaded sonar package into any of the folder
-3. Sonar comes with embedded SQL which can be used for testing sample applications
+3. Sonar comes with embedded SQL which can be used for testing sample applications.
+4. We will see how to configure Sonar with Mysql
+5. Install MySql and workbench and login through command prompt using root credentials
+6. Perform below steps:
 
+[http://dev.mamikon.net/installing-sonarqube-on-ubuntu/](http://dev.mamikon.net/installing-sonarqube-on-ubuntu/)
+
+7. Above link will create database and a user with respected privileges.
+8. Update sonar properties in sonar unzip folder to point to Mysql and database credentials.
+9. Run sonar qube server by running StartSonar.bat file
+10. By default sonar runs on [http://localhost:9000/](http://localhost:9000/)
+11. Login using default sonar credentials (admin/admin)
+12. Settings in Ant Build file 👍 
+
+`
+
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Simple Project analyzed with the SonarQube Scanner for Ant" default="all" basedir="." xmlns:sonar="antlib:org.sonar.ant">
+
+	<!-- ========= Define the main properties of this project ========= -->
+	<property name="src.dir" value="src" />
+	<property name="build.dir" value="target" />
+	<property name="classes.dir" value="${build.dir}/classes" />
+
+	<!-- Define the SonarQube global properties (the most usual way is to pass these properties via the command line) -->
+	<property name="sonar.host.url" value="http://localhost:9000" />
+
+	<!-- Define the Sonar properties -->
+	<property name="sonar.projectKey" value="org.sonarqube:sonarqube-scanner-ant-sample" />
+	<property name="sonar.projectName" value="Ant_Date_Util" />
+	<property name="sonar.projectVersion" value="1.0" />
+	<property name="sonar.language" value="java" />
+	<property name="sonar.sources" value="src" />
+	<property name="sonar.binaries" value="target" />
+	<property name="sonar.sourceEncoding" value="UTF-8" />
+
+	<!-- ========= Define "regular" targets: clean, compile, ... ========= -->
+	<target name="clean">
+		<delete dir="${build.dir}" />
+	</target>
+
+	<target name="init">
+		<mkdir dir="${build.dir}" />
+		<mkdir dir="${classes.dir}" />
+	</target>
+
+	<target name="compile" depends="init">
+		<javac srcdir="${src.dir}" destdir="${classes.dir}" fork="true" debug="true" includeAntRuntime="false" />
+	</target>
+
+	<!-- ========= Define SonarQube Scanner for Ant Target ========= -->
+	<target name="sonar" depends="compile">
+		<taskdef uri="antlib:org.sonar.ant" resource="org/sonar/ant/antlib.xml">
+			<!-- Update the following line, or put the "sonar-ant-task-*.jar" file in your "$HOME/.ant/lib" folder -->
+			<classpath path="C:/Users/svalapi/Downloads/sonar-ant-task-2.2.jar" />
+		</taskdef>
+
+		<!-- Execute SonarQube Scanner for Ant Analysis -->
+		<sonar:sonar xmlns:sonar="antlib:org.sonar.ant">
+
+		</sonar:sonar>
+	</target>
+
+	<!-- ========= The main target "all" ========= -->
+	<target name="all" depends="clean,compile,sonar" />
+
+</project>
+
+`
