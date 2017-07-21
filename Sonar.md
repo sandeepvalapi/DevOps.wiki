@@ -58,7 +58,7 @@ Windows:
 11. Login using default sonar credentials (admin/admin)
 12. Settings in Ant Build file 👍 
 
-`
+> 
 
 <?xml version="1.0" encoding="UTF-8"?>
 <project name="Simple Project analyzed with the SonarQube Scanner for Ant" default="all" basedir="." xmlns:sonar="antlib:org.sonar.ant">
@@ -112,4 +112,4 @@ Windows:
 
 </project>
 
-`
+> 
