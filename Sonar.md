@@ -58,7 +58,9 @@ Windows:
 11. Login using default sonar credentials (admin/admin)
 12. Settings in Ant Build file 
 
-`   
+_Exclude below apostrophe_
+
+ '
         
 	<!-- ========= Copy and make necessary changes ========= -->
     <?xml version="1.0" encoding="UTF-8"?>
@@ -112,4 +114,6 @@ Windows:
 	<!-- ========= The main target "all" ========= -->
 	<target name="all" depends="clean,compile,sonar" />
 
-    </project>`
+    </project>'
+
+13. Run **ant sonar**
