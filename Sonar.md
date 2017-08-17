@@ -117,3 +117,4 @@ _Exclude below apostrophe_
     </project>'
 
 13. Run **ant sonar**, if build is successful you will be able to see code quality report in sonar dashboard
+14. Edit properties and make project name as unique among multiple projects
