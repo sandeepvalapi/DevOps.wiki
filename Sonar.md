@@ -1,4 +1,13 @@
-SonarQube (formerly Sonar[1]) is an open source platform for continuous inspection of code quality.
+## **About Sonar**
+
+SonarQube (formerly Sonar[1]) is an open source platform for continuous inspection of code quality. Sonar can be used for monitoring code quality for any kind of project like Java, .Net or Mobile applications. 
+
+![Sonar flow](https://s3-ap-southeast-2.amazonaws.com/s3.sandeepdocs.images/SonarFlow.png)
+
+## **List of softwares required for running sonar(Linux version)**
+* Ubuntu OS with Administrator access
+* MySql database
+
 
 ##Installing Sonar on Ubuntu 👍 
 
@@ -20,7 +29,7 @@ SonarQube (formerly Sonar[1]) is an open source platform for continuous inspecti
 
 ***
 
-##For configuring MYSQL:
+## Observations and Faq:
 
 While creating maven build using mvn sonar:sonar, we need to enable mysql as public access.
 
@@ -28,13 +37,12 @@ Helpful link:
 
 Question: Failed to connect database cannot create pool connection factory
 
-Answer: http://stackoverflow.com/questions/6865538/solving-a-communications-link-failure-with-jdbc-and-mysql
+Answer: [http://stackoverflow.com/questions/6865538/solving-a-communications-link-failure-with-jdbc-and-mysql](http://stackoverflow.com/questions/6865538/solving-a-communications-link-failure-with-jdbc-and-mysql)
 
-Building using Sonar:
+Maven Build using Sonar:
 
 MVN –e –X –Dsonar.host.url = http://localhost:9000/sonar sonar: sonar
 (Replace localhost with appropriate sonar server location)
-
 
 ***
 
@@ -48,9 +56,7 @@ Windows:
 4. We will see how to configure Sonar with Mysql
 5. Install MySql and workbench and login through command prompt using root credentials
 6. Perform below steps:
-
 [http://dev.mamikon.net/installing-sonarqube-on-ubuntu/](http://dev.mamikon.net/installing-sonarqube-on-ubuntu/)
-
 7. Above link will create database and a user with respected privileges.
 8. Update sonar properties in sonar unzip folder to point to Mysql and database credentials.
 9. Run sonar qube server by running StartSonar.bat file
@@ -58,11 +64,7 @@ Windows:
 11. Login using default sonar credentials (admin/admin)
 12. Settings in Ant Build file 
 
-_Exclude below apostrophe_
-
  '
-        
-	<!-- ========= Copy and make necessary changes ========= -->
     <?xml version="1.0" encoding="UTF-8"?>
     <project name="Simple Project analyzed with the SonarQube Scanner for Ant" default="all" basedir="."
     xmlns:sonar="antlib:org.sonar.ant">
@@ -70,11 +72,7 @@ _Exclude below apostrophe_
         <property name="src.dir" value="src" />
 	<property name="build.dir" value="target" />
 	<property name="classes.dir" value="${build.dir}/classes" />
-
-	<!-- Define the SonarQube global properties (the most usual way is to pass these properties via the command line) -->
 	<property name="sonar.host.url" value="http://localhost:9000" />
-
-	<!-- Define the Sonar properties -->
 	<property name="sonar.projectKey" value="org.sonarqube:sonarqube-scanner-ant-sample" />
 	<property name="sonar.projectName" value="Ant_Date_Util" />
 	<property name="sonar.projectVersion" value="1.0" />
@@ -120,6 +118,3 @@ _Exclude below apostrophe_
 14. Edit properties and make project name as unique among multiple projects
 
 
-Below Picture Shows where sonar is useful in real time 
-
-![Sonar flow](https://s3-ap-southeast-2.amazonaws.com/s3.sandeepdocs.images/SonarFlow.png)
