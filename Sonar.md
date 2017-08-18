@@ -82,21 +82,17 @@ Windows:
 	<property name="sonar.sources" value="src" />
 	<property name="sonar.binaries" value="target" />
 	<property name="sonar.sourceEncoding" value="UTF-8" />
-
 	<!-- ========= Define "regular" targets: clean, compile, ... ========= -->
 	<target name="clean">
 		<delete dir="${build.dir}" />
 	</target>
-
 	<target name="init">
 		<mkdir dir="${build.dir}" />
 		<mkdir dir="${classes.dir}" />
 	</target>
-
 	<target name="compile" depends="init">
 		<javac srcdir="${src.dir}" destdir="${classes.dir}" fork="true" debug="true" includeAntRuntime="false" />
 	</target>
-
 	<!-- ========= Define SonarQube Scanner for Ant Target ========= -->
 	<target name="sonar" depends="compile">
 		<taskdef uri="antlib:org.sonar.ant" resource="org/sonar/ant/antlib.xml">
@@ -104,19 +100,16 @@ Windows:
 			folder -->
 			<classpath path="C:/Users/svalapi/Downloads/sonar-ant-task-2.2.jar" />
 		</taskdef>
-
 		<!-- Execute SonarQube Scanner for Ant Analysis -->
 		<sonar:sonar xmlns:sonar="antlib:org.sonar.ant">
-
 		</sonar:sonar>
 	</target>
-
 	<!-- ========= The main target "all" ========= -->
 	<target name="all" depends="clean,compile,sonar" />
 
 </project>
 ```
-adasdsadsadsad
+The above code snippet is used for configuring ant based project to run sonar. Modify the project name property accordingly. 
 
 
 
