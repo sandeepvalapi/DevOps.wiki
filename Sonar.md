@@ -62,14 +62,16 @@ Windows:
 9. Run sonar qube server by running StartSonar.bat file
 10. By default sonar runs on [http://localhost:9000/](http://localhost:9000/)
 11. Login using default sonar credentials (admin/admin)
-12. Settings in Ant Build file 
-
- '
-    <?xml version="1.0" encoding="UTF-8"?>
-    <project name="Simple Project analyzed with the SonarQube Scanner for Ant" default="all" basedir="."
-    xmlns:sonar="antlib:org.sonar.ant">
-       <!-- ========= Sonar properties for this project ========= -->
-        <property name="src.dir" value="src" />
+12. Settings in Ant Build file
+13. Run **ant sonar**, if build is successful you will be able to see code quality report in sonar dashboard
+14. Edit properties and make project name as unique among multiple projects
+ 
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Simple Project analyzed with the SonarQube Scanner for Ant" default="all" basedir="."
+	xmlns:sonar="antlib:org.sonar.ant">
+	<!-- ========= Sonar properties for this project ========= -->
+	<property name="src.dir" value="src" />
 	<property name="build.dir" value="target" />
 	<property name="classes.dir" value="${build.dir}/classes" />
 	<property name="sonar.host.url" value="http://localhost:9000" />
@@ -99,7 +101,7 @@ Windows:
 	<target name="sonar" depends="compile">
 		<taskdef uri="antlib:org.sonar.ant" resource="org/sonar/ant/antlib.xml">
 			<!-- Update the following line, or put the "sonar-ant-task-*.jar" file in your "$HOME/.ant/lib" 
-    folder -->
+			folder -->
 			<classpath path="C:/Users/svalapi/Downloads/sonar-ant-task-2.2.jar" />
 		</taskdef>
 
@@ -112,20 +114,10 @@ Windows:
 	<!-- ========= The main target "all" ========= -->
 	<target name="all" depends="clean,compile,sonar" />
 
-    </project>'
+</project>
+```
+adasdsadsadsad
 
-`dasdasdasdsadasdasd
-adasdas
-dasda
-das
-das
-das
-das
-dsa
-d
-`
 
-13. Run **ant sonar**, if build is successful you will be able to see code quality report in sonar dashboard
-14. Edit properties and make project name as unique among multiple projects
 
 
