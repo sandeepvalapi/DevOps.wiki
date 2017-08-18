@@ -118,3 +118,8 @@ _Exclude below apostrophe_
 
 13. Run **ant sonar**, if build is successful you will be able to see code quality report in sonar dashboard
 14. Edit properties and make project name as unique among multiple projects
+
+
+Below Picture Shows where sonar is useful in real time 
+
+![Sonar flow](https://s3-ap-southeast-2.amazonaws.com/s3.sandeepdocs.images/SonarFlow.png)
