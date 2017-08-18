@@ -1,1 +1,1 @@
-Looking forward for people to contribute and add content, its not Copyright protected. 
+Looking forward for people to contribute and own this wiki, not Copyright protected. 
