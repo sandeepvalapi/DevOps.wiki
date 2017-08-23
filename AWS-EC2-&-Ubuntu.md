@@ -85,7 +85,8 @@ iptables -A INPUT -i eth0 -p tcp --dport 8080 -j ACCEPT
 iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080
 
 The above step will forward 80 requests to 8080 port
-
+sudo netfilter-persistent save
+sudo netfilter-persistent reload
 
 ***
 Configure Ngnix in ubuntu 👍 
