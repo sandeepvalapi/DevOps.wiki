@@ -89,3 +89,21 @@ The above step will forward 80 requests to 8080 port
 
 ***
 Configure Ngnix in ubuntu 👍 
+
+You should look at using a reverse proxy, such as Nginx.
+Put this in your nginx.config file
+
+```
+server {
+   listen         80;
+
+   server_name    your_ip_address your_server_name
+
+   access_log   /var/log/nginx/your_domain/access.log ;
+   error_log    /var/log/nginx/your_domain/error.log info ;
+
+   location / {
+      proxy_pass  http://127.0.0.1:3000;   # pass requests for dynamic content to Rails app
+   }
+}
+```
