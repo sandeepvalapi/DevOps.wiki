@@ -74,3 +74,18 @@ Since we are using AWS Free tier, all the machines are being running on Ubuntu 1
 
        <https://mobiarch.wordpress.com/2012/07/30/running-jboss-as-7-on-amazon-ec2/>
 
+
+***
+Port forwarding in Ubuntu 👍
+
+iptables -A INPUT -i eth0 -p tcp --dport 80 -j ACCEPT
+
+iptables -A INPUT -i eth0 -p tcp --dport 8080 -j ACCEPT
+
+iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080
+
+The above step will forward 80 requests to 8080 port
+
+
+***
+Configure Ngnix in ubuntu 👍 
