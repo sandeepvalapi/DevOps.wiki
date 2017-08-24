@@ -111,16 +111,16 @@ Windows:
 ```
 The above code snippet is used for configuring ant based project to run sonar. Modify the project name property accordingly. 
 
-
-
 ***
 
-For configuring 3306 port in ec2 👍 
+### For configuring 3306 port in ec2 👍 
 
-Change inbound rules to point to 3306 - mysql 
-Update IP tables using commands to dport port 3306
-Update /etc/mysql/my.cnf or /etc/mysql/mysql.conf.d/my.cnf file to change bind address to 0.0.0.0 from 127.0.0.1
-restart mysql
+* Change inbound rules to point to 3306 - mysql 
+* Update IP tables using commands to dport port 3306
+* Update /etc/mysql/my.cnf or /etc/mysql/mysql.conf.d/my.cnf file to change bind address to 0.0.0.0 from 127.0.0.1
+* restart mysql
 
 ***
+### Helpful Links
 
+https://www.youtube.com/watch?v=aHuQExY360I
