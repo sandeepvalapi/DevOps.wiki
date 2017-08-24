@@ -124,3 +124,35 @@ The above code snippet is used for configuring ant based project to run sonar. M
 ### Helpful Links
 
 https://www.youtube.com/watch?v=aHuQExY360I
+
+***
+
+### Sonar + Maven configuration 👍 
+
+* Update settings.xml with below configuration
+```
+In Plugin groups :
+<pluginGroup>org.sonarsource.scanner.maven</pluginGroup>
+
+In Profiles :
+ <profile>
+   <id>sonar</id>
+   <activation>
+    <activeByDefault>true</activeByDefault>
+  </activation>
+  <properties>
+    <sonar.host.url>http://sonardocker.technology:9000/sonar</sonar.host.url>
+  </properties>
+</profile>
+```
+
+* Add dependencies in maven and run **mvn clean install -U** and then **mvn sonar:sonar**
+
+```
+<dependency>
+<groupId>org.sonarsource.scanner.maven</groupId>
+<artifactId>sonar-maven-plugin</artifactId>
+<version>3.2</version>
+</dependency>
+```
+**Note** : Do not use codehaus plugin or dependencies. Instead use org.sonarscanner plugins
