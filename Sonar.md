@@ -156,3 +156,27 @@ In Profiles :
 </dependency>
 ```
 **Note** : Do not use codehaus plugin or dependencies. Instead use org.sonarscanner plugins
+
+
+***
+
+
+### Configure Sonar without modifying or touching code
+
+1. Download SonarQube Server and unzip and start server.
+2. Access newly started server.
+3. Download sonar-runner 2.4 and unzip in different location.
+4. In project, create sonar-runner.properties file with below configuration.
+   ```sonar.projectKey=Sample_Training
+      sonar.projectName=Sample_Training
+      sonar.projectVersion=1.0
+      sonar.host.url=http://localhost:9000
+      sonar.sourceEncoding=UTF-8
+      sonar.sources=src
+      sonar.language=java
+      sonar.java.binaries=src
+   ```
+5. For Mac users, open terminal and navigate to project path and run below command for maven users:
+   `/Users/svalapi/Downloads/sonar-runner-2.4/bin/sonar-runner -X -Dproject.settings=sonar-runner.properties`
+6. For Project structure or reference ref below project
+   `https://github.com/sandeepvalapi/Sample_Training`
