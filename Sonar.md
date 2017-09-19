@@ -180,3 +180,6 @@ In Profiles :
    `/Users/svalapi/Downloads/sonar-runner-2.4/bin/sonar-runner -X -Dproject.settings=sonar-runner.properties`
 6. For Project structure or reference ref below project
    `https://github.com/sandeepvalapi/Sample_Training`
+7. Helpful Links
+   [http://tanaguru-sonar-plugin.readthedocs.io/en/latest/run-with-sonar-runner/](http://tanaguru-sonar-plugin.readthedocs.io/en/latest/run-with-sonar-runner/)
+   [https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode](https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode)
