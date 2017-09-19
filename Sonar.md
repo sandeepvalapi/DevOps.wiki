@@ -181,5 +181,5 @@ In Profiles :
 6. For Project structure or reference ref below project
    `https://github.com/sandeepvalapi/Sample_Training`
 7. Helpful Links
-   [http://tanaguru-sonar-plugin.readthedocs.io/en/latest/run-with-sonar-runner/](http://tanaguru-sonar-plugin.readthedocs.io/en/latest/run-with-sonar-runner/)
-   [https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode](https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode)
+   * [http://tanaguru-sonar-plugin.readthedocs.io/en/latest/run-with-sonar-runner/](http://tanaguru-sonar-plugin.readthedocs.io/en/latest/run-with-sonar-runner/)
+   * [https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode](https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode)
