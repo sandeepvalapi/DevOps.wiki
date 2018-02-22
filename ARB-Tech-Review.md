@@ -1,7 +1,11 @@
 1	Tech Review Questionnaire
-1.1	Application name	
+
+1.1	Application name
+	
 1.2	All of the requirements stated in the Requirements Definition have been traced to components of the architecture (or their feature/functions) that satisfy the requirement.	
-1.3	There is a clear split between presentation, business logic, data management, and application management services.	
+
+1.3	There is a clear split between presentation, business logic, data management, and application management services.
+	
 1.4	All the assumptions on which performance commitments are based have been documented.	
 1.5	Modelling or a benchmark of the design has been used to demonstrate that performance requirements (data traffic, throughput, and response times) will be met and had been documented.	
 1.6	Potential performance bottlenecks/problems have been highlighted. Cost-effective paths for performance improvements have been provided for these problem areas.	
