@@ -6,7 +6,7 @@ https://www.imore.com/how-edit-your-macs-hosts-file-and-why-you-would-want
 For too many files open in the system :
 
 https://superuser.com/questions/433746/is-there-a-fix-for-the-too-many-open-files-in-system-error-on-os-x-10-7-1
-
+https://stackoverflow.com/questions/10095796/os-x-terminal-ssh-and-too-many-open-files
 ulimit -a
 
 ulimit -n 1000000
