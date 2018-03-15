@@ -11,7 +11,10 @@ ulimit -a
 
 ulimit -n 1000000
 
-```You can check these with:
+```
+
+
+You can check these with:
 
 sysctl kern.maxfiles
 sysctl kern.maxfilesperproc
@@ -22,4 +25,7 @@ sysctl -w kern.maxfilesperproc=18000 (or whatever number you choose)
 To make the change permanent, use sudo to put your settings in /etc/sysctl.conf (which you may have to create), like this:
 
 kern.maxfiles=20480
-kern.maxfilesperproc=18000```
+kern.maxfilesperproc=18000
+
+
+```
