@@ -1,3 +1,11 @@
+For Setting Java_home:
+
+
+$ Path for Java Location
+/Library/Java/JavaVirtualMachines/1.7.0.jdk/Contents/Home
+export JAVA_HOME=<abovepath>
+
+
 For changing host entries:
 
 https://www.imore.com/how-edit-your-macs-hosts-file-and-why-you-would-want
