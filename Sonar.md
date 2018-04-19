@@ -185,19 +185,21 @@ In Profiles :
    * [https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode](https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode)
 
 ### Configure Sonar for Hybris 6.7
-
-
+```
+#Use below two lines for making build fast
 build.parallel=true
 installed.tenants=
 
 sonar.language=java
-sonar.projectName=Georgia Pacific MTN
-sonar.projectKey=georgiapacific
+sonar.projectName=<Project name>
+sonar.projectKey=<unique project key>
 sonar.projectVersion=1.1
 sonar.sourceEncoding=UTF-8
-sonar.excludedExtensions=yprofilecommons,yaasyprofileconnect,yaasconfiguration,xyformsstorefrontcommons,xyformsservices,xyformssamples,xyformsfacades,textfieldconfiguratortemplateservices,textfieldconfiguratortemplatefacades,textfieldconfiguratortemplatebackoffice,textfieldconfiguratortemplateatddtests,textfieldconfiguratortemplateaddon,stocknotificationservices,stocknotificationfacades,stocknotificationaddon,smarteditwebservices,smarteditaddon,smartedit,ruleengineatddtests,promotionenginesamplesaddon,promotionengineatddtests,privacyoverlayeraddon,powertoolsstore,platformservices,personalizationsearchsamplesaddon,pcmbackofficesamplesaddon,orderselfserviceaddon,ordermanagementfacades,npmtestancillary,npmancillary,notificationservices,notificationfacades,notificationaddon,hybrisanalyticsaddon,groovynature,electronicsstore,customerticketingfacades,customerticketingaddon,customerinterestsservices,customerinterestsfacades,customerinterestsaddon,consignmenttrackingservices,consignmenttrackingfacades,consignmenttrackingaddon,configurablebundleservices,configurablebundlefacades,configurablebundleaddon,commercewebservicescommons,commerceservicesatddtests,commerceservices,commerceorgsamplesaddon,commerceorgaddon,commercefacades,cmswebservices,cmssmarteditwebservices,cmssmartedit,cmsfacades,captchaaddon,b2bcommercefacades,b2bcommerce,b2bapprovalprocessfacades,b2bapprovalprocess,b2badmincockpit,b2bacceleratorservices,b2bacceleratorfacades,b2bacceleratoraddon,atddimpex,atddengine,assistedserviceyprofilefacades,assistedserviceyprofileaddon,assistedservicewebservices,assistedservicestorefront,assistedserviceservices,assistedservicepromotionfacades,assistedservicepromotionaddon,assistedservicefacades,assistedservicecustomerinterestsfacades,assistedservicecustomerinterestsaddon,assistedserviceatddtests,apparelstore,angulartestancillary,angularancillary,addonsupport,adaptivesearchsamplesaddon,acceleratorwebservicesaddon,acceleratorstorefrontcommons,acceleratorservices,acceleratorfacades,acceleratorcms
-#sonar.inclusions=gpcommercecore,gpangularweb,gpb2bstorefront,gpcommercecockpits,gpcommercefacades,gpcommercefulfilmentprocess,gpcommerceinitialdata,gpcommercestorefront,gpcommercetest,gpcommercewebservices
+sonar.excludedExtensions=<Extensions which we dont want to pick for sonar tests>
+#sonar.inclusions=<Projects which you want to include>
 #for SonarQube = 6.4
 sonar.host.url=http://localhost:9000
 #sonar.jdbc.url=jdbc:h2:tcp://localhost:9092/sonar
 sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
+
+```
