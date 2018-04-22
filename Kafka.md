@@ -4,7 +4,7 @@
 
 Steps for usage:
 
-`Download Apache Kafka from below link
+```Download Apache Kafka from below link
 https://kafka.apache.org/quickstart
 
 Unzip in your terminal:
@@ -19,4 +19,4 @@ Unzip in your terminal:
 	5. Start producer
 	    bin/kafka-console-producer.sh --broker-list localhost:9092 --topic MyFirstTopic1
 	6. Start consumer
-        bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic MyFirstTopic1﻿`
+        bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic MyFirstTopic1﻿```
