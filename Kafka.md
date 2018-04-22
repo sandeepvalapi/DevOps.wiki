@@ -24,3 +24,5 @@ Unzip in your terminal:
         bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic MyFirstTopic1﻿
 
 ```
+
+Reference : https://www.youtube.com/watch?v=6AYNxdKQ_0o
