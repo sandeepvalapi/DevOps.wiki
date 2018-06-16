@@ -184,7 +184,12 @@ In Profiles :
    * [http://tanaguru-sonar-plugin.readthedocs.io/en/latest/run-with-sonar-runner/](http://tanaguru-sonar-plugin.readthedocs.io/en/latest/run-with-sonar-runner/)
    * [https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode](https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode)
 
-### Configure Sonar for Hybris 6.7
+### Configure Sonar for Hybris 6.7 with Sonar-Scanner
+
+* Download Sonarqube 6.7 and Sonar Scanner 3.0
+* Extract the zip
+* Copy sonar properties file from sonar scanner to your project folder
+* To scan your source code, Run using below command:
 ```
 #Use below two lines for making build fast
 build.parallel=true
@@ -201,5 +206,7 @@ sonar.excludedExtensions=<Extensions which we dont want to pick for sonar tests>
 sonar.host.url=http://localhost:9000
 #sonar.jdbc.url=jdbc:h2:tcp://localhost:9092/sonar
 sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
+
+
 
 ```
