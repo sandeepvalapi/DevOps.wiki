@@ -1,0 +1,1 @@
+## Setting up sonar with jacoco for Hybris projects
