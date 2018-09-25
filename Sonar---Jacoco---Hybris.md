@@ -72,14 +72,18 @@ Download sonarlint from eclipse marketplace and restart eclipse
 
 
 
-## Add this in platform build.xml.
-change the package highlighted.
-Run “ant testall”
-Access hybris/log/junit/index.html
+## Steps from other implementation
+
+* Add this in platform build.xml.
+* change the package highlighted.
+* Run “ant testall”
+* Access hybris/log/junit/index.html
  
+```
 <target name="testall" description="executes only specific tests I provide">
               <callback extname="" target="before_testall"/>
         <annotationtests  packages="com.rnf.*" annotations="unittests,demotests,integrationtests" web="false" />
               <callback extname="" target="after_testall"/>
      </target>
+```
 
