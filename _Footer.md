@@ -1,1 +1,1 @@
-Looking forward for people to contribute and own this wiki, not Copyright protected. 
+With lots of interest, and love towards contributing my free time on technology. Not copyright protected

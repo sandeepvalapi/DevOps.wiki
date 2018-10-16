@@ -1,4 +1,5 @@
 What's Next ?
 
-* Hybris 
-* Custom Frameworks
+* Hybris Sample
+* Selenium with BDD framework
+* Reusable addons for ecommerce system
