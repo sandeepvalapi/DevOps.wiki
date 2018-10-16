@@ -27,4 +27,4 @@ Unzip in your terminal:
 
 Reference : https://www.youtube.com/watch?v=6AYNxdKQ_0o
 
-GitHub Repo : [https://github.com/sandeepvalapi/Spring-Kafka](https://github.com/sandeepvalapi/Spring-Kafka)
+Link to my GitHub Repo : [https://github.com/sandeepvalapi/Spring-Kafka](https://github.com/sandeepvalapi/Spring-Kafka)
