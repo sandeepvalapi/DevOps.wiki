@@ -35,8 +35,8 @@ Steps to update in Hybris:
 Add below entries in local.properties file
 
 sonar.language=java
-sonar.projectName=Georgia Pacific
-sonar.projectKey=GP
+sonar.projectName=Project Name
+sonar.projectKey=Key
 sonar.projectVersion=1.0-SNAPSHOT
 sonar.sourceEncoding=UTF-8
 sonar.excludedExtensions=yemptypackage,acceleratorserviceshmc,bmecat,bmecathmc,classificationsystems,cmsfacades,commerceservices,commerceserviceshmc,commercewebservicescommons,oci,acceleratorcmshmc,acceleratorcms,acceleratorfacades,acceleratorservices,acceleratorstorefrontcommons,addonsupport,captchaaddon,commercefacades
@@ -59,7 +59,7 @@ sonar.java.coveragePlugin=jacoco
 sonar.jacoco.reportPath=${platformhome}/../../log/junit/jacoco.exec
 
 4)	Run below ant task
-ant jacocoalltests -Dtestclasses.extensions="gpcommercewebservices,gpcommercecore,gpb2bstorefront,gpcommercefacades,gpcommercestorefront,gpintegration,gpcommonaddon,gpb2baccaddon,gpb2binitialdata,gpcommercecockpits,gpcommercefulfilmentprocess,gpcommerceinitialdata,gpcommercetest"
+ant jacocoalltests -Dtestclasses.extensions="commercewebservices,commercecore,b2bstorefront,commercefacades,commercestorefront"
 
       1)   Run “ant sonar”
 
