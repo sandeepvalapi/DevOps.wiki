@@ -46,7 +46,7 @@ sonar.host.url=http://localhost:19000
 
 Jacoco Setup For Sonar Code Coverage:
 
-1)	Place the attached JAR file(download it from share file link: https://deloitteus.sharefile.com/d-s8b9e6c028d24787a) inside \hybris\bin\ext-accelerator\acceleratorservices\lib
+1)	Place the attached JAR file(download it externally) inside \hybris\bin\ext-accelerator\acceleratorservices\lib
 
 2)	Modify the line as below in \hybris\bin\ext-accelerator\acceleratorservices\resources\acceleratorservices\ant\acc-ant-sonar.xml
 <classpath path="${ext.acceleratorservices.path}/lib/jacocoant.jar"/>
