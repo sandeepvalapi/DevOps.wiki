@@ -87,3 +87,6 @@ Download sonarlint from eclipse marketplace and restart eclipse
      </target>
 ```
 
+##For Generating PDF report in sonar follow below process(Yet to try if it works or not)
+
+https://www.youtube.com/watch?v=Jtyyfp_28o8
