@@ -1,7 +1,7 @@
 ### Install MYSQL in Mac OSX
 
 1. Download mysql from below link
-https://dev.mysql.com/downloads/mysql/5.7.html
+[Download here](https://dev.mysql.com/downloads/mysql/5.7.html)
 2. Extract and double click on the dmg file
 3. Once extracted, follow the steps and in the last step you will be show with a popup which has one time root password in it.
 4. Make note of one time password. Thats all, installation is completed.
