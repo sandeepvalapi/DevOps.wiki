@@ -1,5 +1,5 @@
 What's Next ?
 
-* Hybris Sample
+* My view on Hybris 
 * Selenium with BDD framework
 * Reusable addons for ecommerce system
