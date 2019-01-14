@@ -7,9 +7,9 @@
 
 * Git always recommends clean branching model. Always keep your branch update before you push any changes.
 ```
-  * *git pull*
-  * *git commit*
-  * *git push*
+   git pull
+   git commit
+   git push
 ```
 
 * Make sure you write proper commit messages before comitting code as it helps reviewer understand the reason of the commit.
