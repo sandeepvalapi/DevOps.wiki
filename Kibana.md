@@ -48,5 +48,7 @@ output {
 3. ./metricbeat
 4. ./logstash -f /Users/svalapi/Documes/ELK/samples/logstash.conf
 5. ./elasticsearch
+6. ./auditbeat setup -> next ./audiobeat -e
+7. ./metricbeat
 
 Profile name ELK in iTerm
