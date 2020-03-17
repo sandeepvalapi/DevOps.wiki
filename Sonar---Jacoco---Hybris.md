@@ -82,7 +82,7 @@ Download sonarlint from eclipse marketplace and restart eclipse
 ```
 <target name="testall" description="executes only specific tests I provide">
               <callback extname="" target="before_testall"/>
-        <annotationtests  packages="com.rnf.*" annotations="unittests,demotests,integrationtests" web="false" />
+        <annotationtests  packages="com.packagename.*" annotations="unittests,demotests,integrationtests" web="false" />
               <callback extname="" target="after_testall"/>
      </target>
 ```
