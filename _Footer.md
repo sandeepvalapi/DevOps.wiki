@@ -1,2 +1,2 @@
-With lots of interest, and love towards contributing my free time on technology. Not copyright protected. Thanks for the viewing :)...
+_With lots of Interest, Love towards contributing my time to Learnings. _
 
