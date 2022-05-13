@@ -1,9 +1,13 @@
-Steps that a developer can follow inorder to setup sonarqube for their SFRA applications
+Developer steps - follow these steps to setup sonarqube for SFRA applications
 
 * [Download](https://docs.sonarqube.org/latest/) Sonarqube
 * [Download](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) Sonar-Scanner
 * Change the sonar-scanner/conf/sonar-scanner.properties attribute 
-`sonar.host.url=http://localhost:9000`
+
+```
+sonar.host.url=http://localhost:9000
+```
+
 * Create sonar-project.properties in the root of your project with below details in it
 
 ```
@@ -33,3 +37,5 @@ sonar.password=password
 ```
 ../sonar-scanner/bin/sonar-scanner -Dsonar.sources="." -Dsonar.login="admin" -Dsonar.password="password"
 ```
+
+* After running the above command you will see EXECUTION SUCCESS message

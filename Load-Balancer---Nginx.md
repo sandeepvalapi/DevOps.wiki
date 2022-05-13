@@ -1,1 +1,0 @@
-http://nginx.org/en/docs/http/load_balancing.html

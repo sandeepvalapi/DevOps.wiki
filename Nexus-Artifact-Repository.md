@@ -1,1 +1,1 @@
-Nexus Artifact Repository, is used to save and share java artifacts to other project team members. 
+This is WIP place. Feel free to add here
