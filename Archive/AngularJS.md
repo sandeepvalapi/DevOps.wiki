@@ -8,3 +8,4 @@
 6. Spend atleast 3 hours per week on Angular JS with focused mind :)
 7. Explore all possibilities of VS Code
 8. Firebase inmem database for angular js applications
+9.
