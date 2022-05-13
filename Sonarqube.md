@@ -543,3 +543,7 @@ Download sonarlint from eclipse marketplace and restart eclipse
   
 
 https://www.youtube.com/watch?v=Jtyyfp_28o8
+
+
+Steps to Configure Sonarqube for Salesforce SFRA projects
+Checkout [here](https://github.com/sandeepvalapi/DevOps.wiki/blob/86bf70f22411121e4685fd61111ec39e6844b12c/Salesforce---Sonar-Cofiguration.md)
